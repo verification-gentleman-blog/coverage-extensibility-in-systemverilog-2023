@@ -6,7 +6,14 @@ class coverage_collector;
         coverpoint op2;
         coverpoint dest;
 
-        cross operation, op1, op2, dest;
+        operation_vs_op1 : cross operation, op1;
+        operation_vs_op2 : cross operation, op2;
+        operation_vs_dest : cross operation, dest;
+
+        same_reg_both_ops : coverpoint (op1 == op2);
+        same_reg_op1_and_dest : coverpoint (op1 == dest);
+        same_reg_op2_and_dest : coverpoint (op2 == dest);
+        same_reg_both_ops_and_dest : coverpoint (op1 == dest && op2 == dest);
     endgroup
 
 
