@@ -1,2 +1,6 @@
 xrun \
+        -coverage functional \
+        -covcleanworkdir \
+        \
+        -incdir src/main/sv \
         src/main/sv/top.sv
