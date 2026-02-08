@@ -1,3 +1,6 @@
 xrun \
+        -coverage functional \
+        -covoverwrite \
+        \
         -incdir src/main/sv \
         src/main/sv/top.sv
