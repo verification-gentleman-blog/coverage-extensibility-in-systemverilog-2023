@@ -3,13 +3,18 @@ module top;
     `include "types.svh"
     `include "instruction.svh"
     `include "coverage_collector.svh"
+    `include "no_mul_div_coverage_collector.svh"
 
 
     initial begin
         automatic instruction instr = new();
         automatic coverage_collector cov_collector = new();
+        automatic no_mul_div_coverage_collector no_mul_div_cov_collector = new();
+
         $display("Instr = %p", instr);
+
         cov_collector.sample(instr);
+        no_mul_div_cov_collector.sample(instr);
     end
 
 endmodule
