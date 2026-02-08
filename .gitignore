@@ -1,0 +1,11 @@
+*.log
+
+# DVT
+/.dvt/*.ls
+/.dvt/*.build.auto.*
+/.dvt/build.config.xml
+/.dvt/.build_config_dict/*
+
+# Xcelium
+xcelium.d/
+xrun.history
