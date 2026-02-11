@@ -1,5 +1,10 @@
 *.log
 
+# DSim
+dsim_work/
+dsim.env
+metrics.db
+
 # DVT
 /.dvt/*.ls
 /.dvt/*.build.auto.*
