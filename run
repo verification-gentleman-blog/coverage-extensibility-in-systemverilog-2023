@@ -1,6 +1,7 @@
-xrun \
-        -coverage functional \
-        -covcleanworkdir \
-        \
+dsim \
         -incdir src/main/sv \
         src/main/sv/top.sv
+
+if [[ -e metrics.db ]]; then
+    dcreport -out_dir dsim_work/cov_report metrics.db
+fi
