@@ -1,6 +1,3 @@
-xrun \
-        -coverage functional \
-        -covcleanworkdir \
-        \
+dsim \
         -incdir src/main/sv \
         src/main/sv/top.sv
