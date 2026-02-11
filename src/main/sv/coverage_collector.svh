@@ -14,6 +14,8 @@ class coverage_collector;
         same_reg_op1_and_dest : coverpoint (op1 == dest);
         same_reg_op2_and_dest : coverpoint (op2 == dest);
         same_reg_both_ops_and_dest : coverpoint (op1 == dest && op2 == dest);
+
+        option.per_instance = 1;
     endgroup
 
 
