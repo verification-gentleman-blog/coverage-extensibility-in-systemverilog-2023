@@ -5,6 +5,7 @@ module top;
     `include "coverage_collector.svh"
     `include "no_mul_div_coverage_collector.svh"
     `include "fewer_regs_coverage_collector.svh"
+    `include "fewer_regs_no_mul_div_coverage_collector.svh"
 
 
     initial begin
@@ -12,12 +13,14 @@ module top;
         automatic coverage_collector cov_collector = new();
         automatic no_mul_div_coverage_collector no_mul_div_cov_collector = new();
         automatic fewer_regs_coverage_collector fewer_regs_cov_collector = new();
+        automatic fewer_regs_no_mul_div_coverage_collector fewer_regs_no_mul_div_cov_collector = new();
 
         $display("Instr = %p", instr);
 
         cov_collector.sample(instr);
         no_mul_div_cov_collector.sample(instr);
         fewer_regs_cov_collector.sample(instr);
+        fewer_regs_no_mul_div_cov_collector.sample(instr);
     end
 
 endmodule
