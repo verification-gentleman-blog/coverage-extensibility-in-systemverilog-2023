@@ -1,8 +1,13 @@
 <'
+import types;
+import instruction;
+
+
 extend sys {
 
     run() is also {
-        print "Hello, world!";
+        var instr: instruction = new;
+        print instr;
     }
 
 }
