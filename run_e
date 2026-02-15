@@ -1,0 +1,2 @@
+specman \
+        -c "load src/main/e/top.e; test"
