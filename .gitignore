@@ -11,6 +11,14 @@ metrics.db
 /.dvt/build.config.xml
 /.dvt/.build_config_dict/*
 
+# SimVision
+.simvision
+
+# Specman
+*.elog
+specman.err
+.rmi_process
+
 # Xcelium
 xcelium.d/
 xrun.history
