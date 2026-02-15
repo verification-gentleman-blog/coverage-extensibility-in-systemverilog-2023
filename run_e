@@ -1,2 +1,33 @@
-specman \
-        -c "load src/main/e/top.e; test; show coverage coverage_collector.cg"
+#!/usr/bin/env bash
+
+
+usage() {
+    cat <<EOF
+Usage: $0 [options]
+
+Options:
+  -g     Start Specman with GUI
+  -h     Show this help message
+EOF
+}
+
+
+GUI=0
+
+while getopts ":gh" opt; do
+    case "$opt" in
+        g) GUI=1 ;;
+        h) usage; exit 0 ;;
+    esac
+done
+
+
+CMD="specman -p 'load src/main/e/top.e'"
+
+if [ "$GUI" -eq 1 ]; then
+    CMD="$CMD -gui"
+else
+    CMD="$CMD -c 'test; show coverage coverage_collector.cg'"
+fi
+
+eval "$CMD"
