@@ -17,6 +17,7 @@ metrics.db
 # Specman
 *.elog
 specman.err
+.rmi_process
 
 # Xcelium
 xcelium.d/
