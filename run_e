@@ -1,2 +1,2 @@
 specman \
-        -c "load src/main/e/top.e; test; show coverage coverage_collector.cg; show coverage no_mul_div_coverage_collector.cg"
+        -c "load src/main/e/top.e; test; show coverage coverage_collector.cg"

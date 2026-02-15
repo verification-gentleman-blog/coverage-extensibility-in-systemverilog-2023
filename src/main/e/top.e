@@ -8,7 +8,7 @@ import no_mul_div_coverage_collector;
 extend sys {
 
     cov_collector: coverage_collector is instance;
-    no_mul_div_cov_collector: no_mul_div_coverage_collector is instance;
+    no_mul_div_cov_collector: FALSE'has_mul_div coverage_collector is instance;
 
 
     run() is also {
