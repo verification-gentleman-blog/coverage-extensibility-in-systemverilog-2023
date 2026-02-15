@@ -3,12 +3,14 @@ import types;
 import instruction;
 import coverage_collector;
 import no_mul_div_coverage_collector;
+import fewer_regs_coverage_collector;
 
 
 extend sys {
 
     cov_collector: coverage_collector is instance;
     no_mul_div_cov_collector: FALSE'has_mul_div coverage_collector is instance;
+    fewer_regs_cov_collector: TRUE'hsa_fewer_regs coverage_collector is instance;
 
 
     run() is also {
@@ -18,6 +20,7 @@ extend sys {
 
         cov_collector.sample(instr);
         no_mul_div_cov_collector.sample(instr);
+        fewer_regs_cov_collector.sample(instr);
     }
 
 }
