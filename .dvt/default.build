@@ -1,3 +1,7 @@
++dvt_init
 -incdir src/main/sv
 src/main/sv/top.sv
 -top top
+
++dvt_init
+src/main/e/top.e
