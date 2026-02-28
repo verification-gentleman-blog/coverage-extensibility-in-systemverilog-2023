@@ -7,7 +7,7 @@ class instruction;
 
 
     function string to_string();
-        return $sformatf("operation = %p, op1 = %p, op2 = %p, dest = %p", operation, op1, op2, dest);
+        return $sformatf("%p %p, %p, %p", operation, dest, op1, op2);
     endfunction
 
 endclass
