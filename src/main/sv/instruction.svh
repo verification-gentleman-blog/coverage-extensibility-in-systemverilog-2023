@@ -6,6 +6,11 @@ class instruction;
     rand register_e dest;
 
 
+    constraint r0_cannot_be_dest {
+        dest != R0;
+    }
+
+
     function string to_string();
         return $sformatf("%p %p, %p, %p", operation, dest, op1, op2);
     endfunction
