@@ -17,6 +17,12 @@ extend sys {
     run() is also {
         var instr: instruction = new;
 
+        gen instr keeping {
+            .operation == ADD;
+            .op1 == R0;
+            .op2 == R1;
+            .dest == R2;
+        };
         print instr;
 
         cov_collector.sample(instr);
