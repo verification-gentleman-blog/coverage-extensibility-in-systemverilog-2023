@@ -15,6 +15,8 @@ module top;
         automatic fewer_regs_coverage_collector fewer_regs_cov_collector = new();
         automatic fewer_regs_no_mul_div_coverage_collector fewer_regs_no_mul_div_cov_collector = new();
 
+        if (!instr.randomize())
+            $fatal(0, "Failed to randomize instruction");
         $display("Instr: %s", instr.to_string());
 
         cov_collector.sample(instr);
