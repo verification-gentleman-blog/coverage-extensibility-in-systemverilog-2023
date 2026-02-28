@@ -8,6 +8,7 @@ class fewer_regs_no_mul_div_coverage_collector extends no_mul_div_coverage_colle
             ignore_bins r4_to_r7 = { R4, R5, R6, R7 };
         }
         coverpoint dest {
+            ignore_bins r0_cannot_be_dest = { R0 };
             ignore_bins r4_to_r7 = { R4, R5, R6, R7 };
         }
 
