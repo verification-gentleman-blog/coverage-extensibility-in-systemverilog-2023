@@ -14,7 +14,7 @@ unit coverage_collector {
         item operation;
         item op1;
         item op2;
-        item dest;
+        item dest using ignore = (dest == R0);
 
         cross operation, op1;
         cross operation, op2;

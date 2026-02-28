@@ -8,6 +8,7 @@ class fewer_regs_coverage_collector extends coverage_collector;
             ignore_bins r4_to_r7 = { R4, R5, R6, R7 };
         }
         coverpoint dest {
+            ignore_bins r0_cannot_be_dest = { R0 };
             ignore_bins r4_to_r7 = { R4, R5, R6, R7 };
         }
 

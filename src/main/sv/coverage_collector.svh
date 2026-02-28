@@ -4,7 +4,9 @@ class coverage_collector;
         coverpoint operation;
         coverpoint op1;
         coverpoint op2;
-        coverpoint dest;
+        coverpoint dest {
+            ignore_bins r0_cannot_be_dest = { R0 };
+        }
 
         operation_vs_op1 : cross operation, op1;
         operation_vs_op2 : cross operation, op2;
