@@ -15,7 +15,12 @@ module top;
         automatic fewer_regs_coverage_collector fewer_regs_cov_collector = new();
         automatic fewer_regs_no_mul_div_coverage_collector fewer_regs_no_mul_div_cov_collector = new();
 
-        if (!instr.randomize())
+        if (!instr.randomize() with {
+            operation == ADD;
+            op1 == R0;
+            op2 == R1;
+            dest == R2;
+        })
             $fatal(0, "Failed to randomize instruction");
         $display("Instr: %s", instr.to_string());
 
