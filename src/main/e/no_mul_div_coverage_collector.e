@@ -5,7 +5,7 @@ extend coverage_collector {
 
     when FALSE'has_mul_div {
         cover cg is also {
-            item operation using also ignore = (operation in [ MUL,  DIV ]);
+            item operation using also ignore = (prev or operation in [ MUL,  DIV ]);
         }
     }
 };
