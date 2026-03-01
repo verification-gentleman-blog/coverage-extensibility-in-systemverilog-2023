@@ -10,8 +10,8 @@ extend sys {
 
     cov_collector: coverage_collector is instance;
     no_mul_div_cov_collector: FALSE'has_mul_div coverage_collector is instance;
-    fewer_regs_cov_collector: TRUE'hsa_fewer_regs coverage_collector is instance;
-    fewer_regs_no_mul_div_cov_collector: TRUE'hsa_fewer_regs FALSE'has_mul_div coverage_collector is instance;
+    fewer_regs_cov_collector: TRUE'has_fewer_regs coverage_collector is instance;
+    fewer_regs_no_mul_div_cov_collector: TRUE'has_fewer_regs FALSE'has_mul_div coverage_collector is instance;
 
 
     run() is also {
