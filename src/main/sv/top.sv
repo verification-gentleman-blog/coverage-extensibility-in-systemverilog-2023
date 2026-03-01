@@ -6,6 +6,7 @@ module top;
     `include "no_mul_div_coverage_collector.svh"
     `include "fewer_regs_coverage_collector.svh"
     `include "fewer_regs_no_mul_div_coverage_collector.svh"
+    `include "enhanced_coverage_collector.svh"
 
 
     initial begin
@@ -14,6 +15,7 @@ module top;
         automatic no_mul_div_coverage_collector no_mul_div_cov_collector = new();
         automatic fewer_regs_coverage_collector fewer_regs_cov_collector = new();
         automatic fewer_regs_no_mul_div_coverage_collector fewer_regs_no_mul_div_cov_collector = new();
+        automatic enhanced_coverage_collector enhanced_cov_collector = new();
 
         if (!instr.randomize() with {
             operation == ADD;
@@ -28,6 +30,7 @@ module top;
         no_mul_div_cov_collector.sample(instr);
         fewer_regs_cov_collector.sample(instr);
         fewer_regs_no_mul_div_cov_collector.sample(instr);
+        enhanced_cov_collector.sample(instr);
     end
 
 endmodule
